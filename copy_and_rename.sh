@@ -9,6 +9,7 @@
 # ./copy_and_rename.sh  "C:/Users/david/Pictures/0-2009/2009_06_20" "C:/Users/david/Pictures/Christmas Photos/2009_06_20"
 
 # Exit immediately if a command exits with a non-zero status
+set -e
 
 # --- Input validation ---
 if [ "$#" -ne 2 ]; then
